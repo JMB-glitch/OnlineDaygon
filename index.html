@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Christmas Music Festival</title>
+<meta name="description" content="Online Christmas caroling with playlists, snow, Santa and festive music.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="snow"></canvas>
+<div class="stars" id="stars"></div>
+
+
+<div class="wrap">
+<main class="one">
+ <h1 class="mh">🎶 Online Caroling 🎄</h1>
+ <div class="player mini">
+  <div class="row">
+   <div class="art" id="art">🎄</div>
+   <div class="meta"><div id="ttl">Christmas Music</div><div id="note">Tap play if the music does not start</div></div>
+   <button id="pp" aria-label="Play or pause">▶</button>
+  </div>
+  <div class="bar" id="pbar" style="cursor:pointer"><div id="prog"></div></div>
+  <div class="tm"><span id="cur">0:00</span><span id="dur">0:00</span></div>
+  <div class="vol">🔈<input id="vol" type="range" min="0" max="100" value="80" aria-label="Volume">🔊</div>
+ </div>
+ <div class="pay" id="support">
+  <h3>🎄 Spread the Christmas Spirit! ❤️</h3>
+  <div class="ask">Mo dawat rakog online hulog:</div>
+  <div class="who"><span>Ninong/Ninang</span><span>Uncle/Auntie</span><span>Kuya/Ate</span><span>Pa/Ma</span><span>Mego/Mega</span></div>
+  <div class="badges"><span style="background:#0a62d6">GCash</span><span style="background:#0b9f55">Maya</span></div>
+  <div class="num">09940725938</div>
+  <button class="btn sm" data-copy>📋 Copy Number</button>
+  <div id="cmsg"></div>
+  <div class="ty">Thank you and Merry Christmas! 🎅</div>
+ </div>
+</main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
